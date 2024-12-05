@@ -54,7 +54,11 @@ In your `app/controllers` directory create a new file called 'Lists.php' and we 
 class Lists extends Controller{
     public function __construct(){
       // Load Models
-      $this->listModel = $this->model("ListsModel"); // NB - It is important that the model name you pass here is spelt the same as your model file name.
+     /*
+      *  NB - It is important that the model name you pass here is
+      * spelt the same as your model file name.
+     */
+      $this->listModel = $this->model("ListsModel"); 
     }
 
     // Load All Posts
@@ -73,4 +77,5 @@ class Lists extends Controller{
     public function delete($id){
       // Used when deleting a specific list
     }
+}
 ```
