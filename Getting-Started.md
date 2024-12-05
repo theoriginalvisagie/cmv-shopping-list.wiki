@@ -30,3 +30,25 @@ Depending on if a feature requires to work with multiple tables that are connect
 
 Let's say you want to add a feature called **Lists**, where a user can create lists and then assign items to a specific list.
 
+We need to create the following:
+- Model
+- Controller
+- View
+- Add a way for the user to access the feature.
+
+# Step 1 - Create Model:
+In your `app/models` directory create a new file called 'ListsModel.php' and add the following code to it:
+```php
+class ListsModel {
+    private $db;
+    
+    public function __construct(){
+      $this->db = new Database;
+    }
+}
+```
+
+# Step 2: Create Controller:
+In your `app/controllers` directory create a new file called 'Lists.php' and we can then add some basic code to it:
+```php
+```
