@@ -40,10 +40,10 @@ Options -Indexes
 ```
 - `root/.env`
 ```env
-DB_HOST=<your-batabase-host>
-DB_USER=<your-batabase-username>
-DB_PASS=<your-batabase-password>
-DB_NAME=<your-batabase-name>
+DB_HOST=<your-database-host>
+DB_USER=<your-database-username>
+DB_PASS=<your-database-password>
+DB_NAME=<your-database-name>
 
 APP_ENV=development
 APP_DEBUG=true
@@ -54,7 +54,7 @@ DEV_URL_ROOT=http://localhost/<your-project-name>
 ```
 
 ## Step 3:
-Depending on if you are runnning the project in Docker or XAMPP you should be able to visit one of the following urls to view it:
+Depending on if you are running the project in Docker or XAMPP you should be able to visit one of the following urls to view it:
 - Docker: 
 - XAMPP: `http://localhost/<your-project-name>`
 
