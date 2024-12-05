@@ -48,7 +48,7 @@ class ListsModel {
 }
 ```
 
-# Step 2: Create Controller:
+# Step 2 - Create Controller:
 In your `app/controllers` directory create a new file called 'Lists.php' and we can then add some basic code to it:
 ```php
 ```
