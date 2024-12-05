@@ -57,3 +57,6 @@ DEV_URL_ROOT=http://localhost/<your-project-name>
 Depending on if you are runnning the project in Docker or XAMPP you should be able to visit one of the following urls to view it:
 - Docker: 
 - XAMPP: `http://localhost/<your-project-name>`
+
+# Getting Started:
+[Here](https://github.com/theoriginalvisagie/cmv-shopping-list/wiki/Getting-Started) we go through the project directory and explain how to add new features/models.
